@@ -114,19 +114,6 @@ All inputs and outputs are described in the help of each function, for example
   average covariate contribution of the training set, or of the reference batch with M-ComBat.
 - `bayesdata_without_covariates` is on the standardized scale, not in the original units.
 
-## Comparison with the other versions
-
-On simulated data (40 features, 100 subjects and 21 new subjects, 3 batches), with and without
-reference batch and with parametric and non-parametric adjustments:
-
-- the results match the Python functions of Inês Won Sampaio, for both estimate and apply (maximum
-  absolute difference below 1e-6);
-- without reference batch, the estimate function matches `combat.m` by J.-P. Fortin (maximum absolute
-  difference below 1e-5). As in the Python version, the convergence threshold of the parametric
-  estimate is 0.0001, while `combat.m` uses 0.001.
-
-The comparison was run in GNU Octave.
-
 ## References
 
 - Original ComBat model: Johnson WE, Li C, Rabinovic A. Adjusting batch effects in microarray expression
