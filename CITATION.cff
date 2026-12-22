@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the original work in the README."
+title: "neurocombat_matlab: ComBat and M-ComBat harmonization in MATLAB with separate estimate and apply functions"
+type: software
+authors:
+  - family-names: Tassi
+    given-names: Emma
+version: 1.0.0
+license: MIT
