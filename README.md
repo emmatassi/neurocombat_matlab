@@ -140,4 +140,4 @@ MIT License (see `LICENSE`). The licences of the original projects are in
 
 ## Contact
 
-Emma Tassi - [email to be added]
+Emma Tassi - [emma.tassi@policlinico.mi.it]
